@@ -5,17 +5,19 @@ A simple To-Do List application built with Flutter. It supports:
 - View tasks in a scrollable list
 - Mark tasks as complete
 - Delete tasks
-- Persist tasks locally using `shared_preferences` (closing the app does not erase data)
+
 
 ## Group Members
 
-| # | Full Name | Registration Number | Role |
-|---:|---|---|---|
-| 1 | **(Add member name)** | (Reg No) | (Role) |
-| 2 | **(Add member name)** | (Reg No) | (Role) |
-| 3 | **(Add member name)** | (Reg No) | (Role) |
+| 1 | AKILA INNOCENT GWIMO| 30731/T.2023 
+| 2 | HABIRI JOSEPH| 30348/T.2023 
+| 3 | KIHEGA ALPHA DENISS | 31653/T.2023 
+| 4 | ALLEN JOHN MLOWOKA | 32257/T.2023 
+| 5 | NZELU HELLENA AMAN | 31268/T.2023 
+| 6 | ALI HAITHAM MBARUKU | 30916/T.2023
+| 7 | JACOB L BULLUGU | 31003/T.2023 
 
-> Replace the table entries with your real group member details.
+
 
 ## How to Run
 
@@ -51,6 +53,4 @@ Screenshots are inside the `screenshots/` folder:
 - Completing a task: `screenshots/completing_task.png`
 - Deleting a task: `screenshots/deleting_task.png`
 
-## Repository URL
-After you push to GitHub, paste your repository URL here (example):
-`https://github.com/username/flutter-todo-app`
+
